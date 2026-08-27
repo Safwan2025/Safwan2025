@@ -1,0 +1,49 @@
+name: Import GitHub profile README
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Restore clean repository history
+        env:
+          REPOSITORY_BUNDLE: |
+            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
+        run: |
+          printf '%s' "$REPOSITORY_BUNDLE" | base64 --decode --ignore-garbage > /tmp/repository.bundle
+          git fetch /tmp/repository.bundle refs/heads/main:refs/heads/imported-content
+          git push origin refs/heads/imported-content:refs/heads/profile-main --force
