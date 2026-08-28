@@ -1,43 +1,34 @@
-# Hi, I'm Safwan Kher Allah 👋
+# Hi, I'm Safwan 👋
 
-### Software Engineer · Developer Advocate · Cloud & Data Engineer · Technical Educator
+## Full-Stack Product Engineer
 
-I build software and help developers understand, use, and improve technology. My work combines hands-on engineering with technical education, developer experience, community feedback, and cloud/data delivery.
+I build web products, APIs and cloud-backed systems using React, TypeScript, Node.js, Python and AWS.
 
-[![Developer Advocate Portfolio](https://img.shields.io/badge/Featured-Developer%20Advocate%20Portfolio-0969da?logo=github)](https://safwan2025.github.io/developer-advocate-portfolio/)
-[![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0a66c2?logo=linkedin)](https://www.linkedin.com/in/safwan-kherallah-24031987)
+I enjoy working across the product stack: understanding the user problem, shaping a useful slice, building the interface and API, and improving the system through tests and feedback.
 
-## What I do
+[**Full-Stack Product Engineering Portfolio →**](https://safwan2025.github.io/full-stack-product-engineering-portfolio/)
 
-- **Software engineering:** build maintainable frontend, backend, API, and developer-tooling solutions
-- **Developer advocacy:** create runnable examples, practical documentation, demos, and feedback loops
-- **Cloud & data engineering:** work with AWS, Databricks, Spark/PySpark, SQL, and modern data workflows
-- **Technical education:** design and deliver workshops, hands-on labs, mentoring, and structured learning journeys
+## Currently building
 
-## Featured portfolio
+- [SaaS Engagement Platform](https://github.com/Safwan2025/saas-engagement-platform) — multi-tenant React and NestJS product with RBAC, events, analytics and webhooks
+- [Embeddable Widget SDK](https://github.com/Safwan2025/embeddable-widget-sdk) — typed React widget for third-party applications with style isolation and a clear integration API
+- [Event Attribution Engine](https://github.com/Safwan2025/event-attribution-engine) — FastAPI service for idempotent event ingestion, ordering and attribution
+- [AI Product Insights](https://github.com/Safwan2025/ai-product-insights) — validated AI explanations built on deterministic product metrics
 
-My **[Developer Advocate Portfolio](https://safwan2025.github.io/developer-advocate-portfolio/)** brings together four practical projects:
+## Engineering interests
 
-- **QUL Data Starter** — TypeScript validation and query tooling for structured Qur'anic resource metadata
-- **Qur'an Resource Explorer** — an accessible, zero-dependency developer demo
-- **OSS Feedback Triage** — a Python CLI for explainable developer-feedback prioritization
-- **Developer Advocate Field Guide** — reusable templates for tutorials, webinars, community feedback, and DevRel operations
+- Product engineering and SaaS systems
+- APIs, integrations and developer experience
+- Event-driven and data-processing systems
+- AI-assisted development with engineering judgment
+- Testing, cloud delivery and observable software
 
-**[Explore the repository →](https://github.com/Safwan2025/developer-advocate-portfolio)**
+## Currently exploring
 
-## Selected toolkit
+- Deeper NestJS architecture through hands-on product development
+- Scalable event-processing patterns
+- AI-native product workflows with deterministic boundaries
 
-| Engineering | Cloud & data | Developer enablement |
-|---|---|---|
-| React, TypeScript, JavaScript, Python, Java, Node.js, FastAPI | AWS, Databricks, Spark/PySpark, SQL, PostgreSQL, MongoDB, Oracle | Technical writing, workshops, mentoring, GitHub Actions, developer feedback |
+I use AI as an engineering accelerator for exploration, debugging, tests, documentation and refactoring. I still validate generated code, inspect edge cases and keep business rules understandable.
 
-## Ongoing real-world work
-
-I contribute to **[Al‑Ruqi Qur'an Digital Platform](https://alruqi-quran.org/)**, an ongoing real-world Qur'an technology project. Its source code, internal architecture, credentials, and operational details are private.
-
-## How I work
-
-I care about the complete developer journey: discovery, first success, reliable integration, clear troubleshooting, and a feedback path that leads to measurable improvement.
-
-📍 Dortmund, Germany  
-💬 [Connect with me on LinkedIn](https://www.linkedin.com/in/safwan-kherallah-24031987)
+Based in Germany · [LinkedIn](https://www.linkedin.com/in/safwan-kherallah-24031987) · [Portfolio](https://safwan2025.github.io/full-stack-product-engineering-portfolio/)
