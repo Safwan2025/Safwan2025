@@ -23,6 +23,10 @@ Led end-to-end engineering delivery across business applications, APIs, integrat
 
 [**Full-Stack Product Engineering Portfolio →**](https://safwan2025.github.io/full-stack-product-engineering-portfolio/)
 
+
+
+[**Applied AI & Arabic Language Engineering Portfolio →**](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/) — selected AI case studies and an interactive Arabic transcript evaluation lab.
+
 ## Selected engineering work
 
 - [SaaS Engagement Platform](https://github.com/Safwan2025/saas-engagement-platform) - multi-tenant React and NestJS product with RBAC, events, analytics and webhooks
