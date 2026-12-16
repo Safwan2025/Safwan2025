@@ -1,5 +1,10 @@
 # Hi, I'm Safwan 👋
 
+## Portfolio navigation
+
+[Interactive CV](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/cv/) · [Applied AI & Arabic Speech Studio](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/) · [Full-stack Engineering](https://safwan2025.github.io/full-stack-product-engineering-portfolio/) · [Developer Advocate Portfolio](https://safwan2025.github.io/developer-advocate-portfolio/)
+
+
 ## Engineering Leader | Full-Stack, Cloud & Data
 
 I lead and build software systems across frontend, backend, cloud and data - combining hands-on engineering with architecture, delivery ownership, technical leadership and stakeholder communication.
