@@ -2,7 +2,9 @@
 
 **Software Engineer | Applied AI, Full-Stack, Cloud & Data**
 
-Dortmund, Germany · International engineering experience · [LinkedIn](https://www.linkedin.com/in/safwan-kherallah-24031987)
+### 👉 Main portfolio: **[Portfolio Hub & interactive CV](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/cv/)**: 18 projects, live demos and source code
+
+Dortmund, Germany · International engineering experience · [LinkedIn](https://www.linkedin.com/in/safwan-kherallah)
 
 I connect enterprise software experience with hands-on engineering, cloud and data architecture, and technical education. I am particularly interested in building reliable, traceable AI applications and in turning technically complex systems into software that teams can understand, operate and improve.
 
@@ -91,4 +93,4 @@ My professional software experience, technical teaching work and independent ref
 
 I am looking for an engineering team where I can contribute my software and technical education background while continuing to deepen my practical Applied AI, cloud and DevOps experience. I am open to direct employment and structured technical onboarding.
 
-**[German CV](https://interactive-cv-de.vercel.app/)** · **[International CV](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/cv/)** · **[LinkedIn](https://www.linkedin.com/in/safwan-kherallah-24031987)** · **[All public repositories](https://github.com/Safwan2025?tab=repositories)**
+**[German CV](https://interactive-cv-de.vercel.app/)** · **[International CV](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/cv/)** · **[LinkedIn](https://www.linkedin.com/in/safwan-kherallah)** · **[All public repositories](https://github.com/Safwan2025?tab=repositories)**
