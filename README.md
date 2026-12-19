@@ -1,6 +1,6 @@
 # Safwan Kher Allah
 
-**Software Engineer · Applied AI & Cloud Engineering · Data Platforms · Technical Education**
+**Software Engineer | Applied AI, Full-Stack, Cloud & Data**
 
 Dortmund, Germany · International engineering experience · [LinkedIn](https://www.linkedin.com/in/safwan-kherallah-24031987)
 
